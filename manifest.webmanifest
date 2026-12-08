@@ -1,0 +1,10 @@
+{
+  "name": "Mirapp's",
+  "short_name": "Mirapp's",
+  "description": "Descubra projetos Miraculous feitos pela comunidade.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#17132b",
+  "theme_color": "#17132b",
+  "icons": [{ "src": "/mirapps-icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}
